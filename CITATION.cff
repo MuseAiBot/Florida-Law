@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Florida-Law, please cite it as below."
+type: software
+title: Florida-Law
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Florida law reference library - a collection of Florida law references and resources."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/Florida-Law"
+url: "https://museaibot.github.io/Florida-Law/"
+license: MIT
+keywords:
+  - florida
+  - law
+  - legal
+  - reference
+  - museai
+  - museaiagent
+  - museaiagentic
+  - museaiagents
